@@ -1,0 +1,4223 @@
+[
+  {
+    "kode_produk": "8998866632287",
+    "nama_produk_referensi": "AQUVIVA",
+    "stok_awal": 86,
+    "stok_akhir": 39,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Etalase Depan - Minuman"
+  },
+  {
+    "kode_produk": "2340146",
+    "nama_produk_referensi": "SPOIT 1ML",
+    "stok_awal": 60,
+    "stok_akhir": 53,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak D1 - Alat Kesehatan"
+  },
+  {
+    "kode_produk": "1220103",
+    "nama_produk_referensi": "LACTO-B",
+    "stok_awal": 56,
+    "stok_akhir": 8,
+    "stok_minimum": 10,
+    "status_stok": "Stok Menipis",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8999809700025",
+    "nama_produk_referensi": "VICEE LEMON",
+    "stok_awal": 42,
+    "stok_akhir": 5,
+    "stok_minimum": 10,
+    "status_stok": "Stok Menipis",
+    "lokasi_rak": "Rak C1 - Vitamin & Suplemen"
+  },
+  {
+    "kode_produk": "8999809700056",
+    "nama_produk_referensi": "VICEE ANGGUR",
+    "stok_awal": 109,
+    "stok_akhir": 78,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak C1 - Vitamin & Suplemen"
+  },
+  {
+    "kode_produk": "8997021872735",
+    "nama_produk_referensi": "HOT IN GO 100G",
+    "stok_awal": 104,
+    "stok_akhir": 84,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "1120015",
+    "nama_produk_referensi": "AMLODIPINE 5MG",
+    "stok_awal": 51,
+    "stok_akhir": 3,
+    "stok_minimum": 10,
+    "status_stok": "Stok Menipis",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "8999908042408",
+    "nama_produk_referensi": "MY BABY PWDR ORGNL 90",
+    "stok_awal": 73,
+    "stok_akhir": 32,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "1120026",
+    "nama_produk_referensi": "CETERIZINE 10MG",
+    "stok_awal": 29,
+    "stok_akhir": 7,
+    "stok_minimum": 15,
+    "status_stok": "Stok Menipis",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8992003782354",
+    "nama_produk_referensi": "ANTANGIN JRG",
+    "stok_awal": 68,
+    "stok_akhir": 38,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak C1 - Vitamin & Suplemen"
+  },
+  {
+    "kode_produk": "1220104",
+    "nama_produk_referensi": "LODIA",
+    "stok_awal": 85,
+    "stok_akhir": 74,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "1220096",
+    "nama_produk_referensi": "GRANTUSIF",
+    "stok_awal": 35,
+    "stok_akhir": 14,
+    "stok_minimum": 20,
+    "status_stok": "Stok Menipis",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8994064112491",
+    "nama_produk_referensi": "DODO NIPPLE MIX GEPENG",
+    "stok_awal": 81,
+    "stok_akhir": 35,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "1120032",
+    "nama_produk_referensi": "DICLOFENAK SODIUM 50MG",
+    "stok_awal": 96,
+    "stok_akhir": 58,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "1120049",
+    "nama_produk_referensi": "METHYLPREDNISOLONE 4MG",
+    "stok_awal": 86,
+    "stok_akhir": 67,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "2340143",
+    "nama_produk_referensi": "SPOIT 10ML",
+    "stok_awal": 130,
+    "stok_akhir": 86,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak D1 - Alat Kesehatan"
+  },
+  {
+    "kode_produk": "8999809700049",
+    "nama_produk_referensi": "VICEE STRAWBERRY",
+    "stok_awal": 95,
+    "stok_akhir": 67,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak C1 - Vitamin & Suplemen"
+  },
+  {
+    "kode_produk": "8998667100206",
+    "nama_produk_referensi": "PARAMEX",
+    "stok_awal": 128,
+    "stok_akhir": 79,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "1210010",
+    "nama_produk_referensi": "PI KANG SHUANG 5G",
+    "stok_awal": 108,
+    "stok_akhir": 79,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "1220064",
+    "nama_produk_referensi": "ANTIMO",
+    "stok_awal": 50,
+    "stok_akhir": 22,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "8999777015596",
+    "nama_produk_referensi": "HANSAPLAST JUMBO",
+    "stok_awal": 47,
+    "stok_akhir": 8,
+    "stok_minimum": 15,
+    "status_stok": "Stok Menipis",
+    "lokasi_rak": "Rak D1 - Alat Kesehatan"
+  },
+  {
+    "kode_produk": "8997004080010",
+    "nama_produk_referensi": "AIR GELAS JS",
+    "stok_awal": 75,
+    "stok_akhir": 29,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "8992858213119",
+    "nama_produk_referensi": "BIOPLACENTON 15G",
+    "stok_awal": 20,
+    "stok_akhir": 7,
+    "stok_minimum": 10,
+    "status_stok": "Stok Menipis",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8997021870908",
+    "nama_produk_referensi": "HOT IN CREAM STRONG 60G",
+    "stok_awal": 44,
+    "stok_akhir": 5,
+    "stok_minimum": 5,
+    "status_stok": "Stok Menipis",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8992695914569",
+    "nama_produk_referensi": "POLIDENT ADHESIVE 60G",
+    "stok_awal": 89,
+    "stok_akhir": 71,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "1120021",
+    "nama_produk_referensi": "CANDESARTAN 8MG",
+    "stok_awal": 71,
+    "stok_akhir": 28,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "1120059",
+    "nama_produk_referensi": "SIMVASTATIN 20MG",
+    "stok_awal": 73,
+    "stok_akhir": 56,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "8995227500834",
+    "nama_produk_referensi": "BALSEM CAP KAKI TIGA 30G",
+    "stok_awal": 112,
+    "stok_akhir": 76,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Etalase Depan - Minuman"
+  },
+  {
+    "kode_produk": "8997028988996",
+    "nama_produk_referensi": "TESTPACK ONEMED",
+    "stok_awal": 95,
+    "stok_akhir": 52,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak D1 - Alat Kesehatan"
+  },
+  {
+    "kode_produk": "8995858999991",
+    "nama_produk_referensi": "MIXAGRIP FLU",
+    "stok_awal": 83,
+    "stok_akhir": 43,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8992989010571",
+    "nama_produk_referensi": "CENDO XITROL 0,6ML",
+    "stok_awal": 63,
+    "stok_akhir": 57,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "1220219",
+    "nama_produk_referensi": "DEXTEEM PLUS",
+    "stok_awal": 52,
+    "stok_akhir": 20,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "2340153",
+    "nama_produk_referensi": "IV CATHETHER 22G",
+    "stok_awal": 118,
+    "stok_akhir": 81,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak D1 - Alat Kesehatan"
+  },
+  {
+    "kode_produk": "8997014040225",
+    "nama_produk_referensi": "ULTRAFLU",
+    "stok_awal": 93,
+    "stok_akhir": 76,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8995227500261",
+    "nama_produk_referensi": "LARUTAN CAP KAKI TIGA 500ML",
+    "stok_awal": 39,
+    "stok_akhir": 8,
+    "stok_minimum": 15,
+    "status_stok": "Stok Menipis",
+    "lokasi_rak": "Etalase Depan - Minuman"
+  },
+  {
+    "kode_produk": "8997239630103",
+    "nama_produk_referensi": "ADEM SARI",
+    "stok_awal": 111,
+    "stok_akhir": 65,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Etalase Depan - Minuman"
+  },
+  {
+    "kode_produk": "8992989010236",
+    "nama_produk_referensi": "CENDO LYTEERS 0,6ML",
+    "stok_awal": 124,
+    "stok_akhir": 88,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "1220114",
+    "nama_produk_referensi": "PARATUSIN",
+    "stok_awal": 103,
+    "stok_akhir": 87,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8992858564204",
+    "nama_produk_referensi": "PROMAG SUSP SCHT",
+    "stok_awal": 101,
+    "stok_akhir": 80,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "8997025201203",
+    "nama_produk_referensi": "SUTRA GERIGI 3+1S",
+    "stok_awal": 95,
+    "stok_akhir": 68,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak D1 - Alat Kesehatan"
+  },
+  {
+    "kode_produk": "1120047",
+    "nama_produk_referensi": "MEFENAMIC ACID 500MG",
+    "stok_awal": 38,
+    "stok_akhir": 15,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8999908071903",
+    "nama_produk_referensi": "BODREX MIGRA",
+    "stok_awal": 61,
+    "stok_akhir": 51,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "8999809700032",
+    "nama_produk_referensi": "VICEE JERUK",
+    "stok_awal": 59,
+    "stok_akhir": 17,
+    "stok_minimum": 20,
+    "status_stok": "Stok Menipis",
+    "lokasi_rak": "Rak C1 - Vitamin & Suplemen"
+  },
+  {
+    "kode_produk": "OBT0298",
+    "nama_produk_referensi": "PIPET TETES",
+    "stok_awal": 125,
+    "stok_akhir": 99,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "8994455850001",
+    "nama_produk_referensi": "ETAWALIN",
+    "stok_awal": 14,
+    "stok_akhir": 1,
+    "stok_minimum": 15,
+    "status_stok": "Stok Menipis",
+    "lokasi_rak": "Rak C1 - Vitamin & Suplemen"
+  },
+  {
+    "kode_produk": "8997025201739",
+    "nama_produk_referensi": "SUTRA 003 2S",
+    "stok_awal": 56,
+    "stok_akhir": 32,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak D1 - Alat Kesehatan"
+  },
+  {
+    "kode_produk": "8997015860113",
+    "nama_produk_referensi": "NEOPLAST HYDO GUARD",
+    "stok_awal": 78,
+    "stok_akhir": 48,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "1220085",
+    "nama_produk_referensi": "DIATABS",
+    "stok_awal": 121,
+    "stok_akhir": 76,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "1220071",
+    "nama_produk_referensi": "CATAFLAM 50MG",
+    "stok_awal": 45,
+    "stok_akhir": 30,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8997007270159",
+    "nama_produk_referensi": "MAGIC POWER SPRAY",
+    "stok_awal": 79,
+    "stok_akhir": 45,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8995858192620",
+    "nama_produk_referensi": "MIXAGRIP FLU & BATUK",
+    "stok_awal": 70,
+    "stok_akhir": 40,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "1210006",
+    "nama_produk_referensi": "BETAMETHASONE 5G",
+    "stok_awal": 36,
+    "stok_akhir": 31,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8999908984104",
+    "nama_produk_referensi": "VIT D3 K2 IPI",
+    "stok_awal": 74,
+    "stok_akhir": 61,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "1220083",
+    "nama_produk_referensi": "DIAPET",
+    "stok_awal": 51,
+    "stok_akhir": 27,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8992858564006",
+    "nama_produk_referensi": "PROMAG HERBAL",
+    "stok_awal": 107,
+    "stok_akhir": 65,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak C1 - Vitamin & Suplemen"
+  },
+  {
+    "kode_produk": "1120041",
+    "nama_produk_referensi": "LANSOPRAZOLE 30MG",
+    "stok_awal": 87,
+    "stok_akhir": 54,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "1220102",
+    "nama_produk_referensi": "IMBOOST FORCE",
+    "stok_awal": 134,
+    "stok_akhir": 95,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak C1 - Vitamin & Suplemen"
+  },
+  {
+    "kode_produk": "8992772401012",
+    "nama_produk_referensi": "VEGETA HERBAL",
+    "stok_awal": 70,
+    "stok_akhir": 62,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak C1 - Vitamin & Suplemen"
+  },
+  {
+    "kode_produk": "8993347006847",
+    "nama_produk_referensi": "MICROLAX GEL",
+    "stok_awal": 86,
+    "stok_akhir": 62,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "8997223690052",
+    "nama_produk_referensi": "ONOIWA 15ML",
+    "stok_awal": 73,
+    "stok_akhir": 57,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak C1 - Vitamin & Suplemen"
+  },
+  {
+    "kode_produk": "8999908285003",
+    "nama_produk_referensi": "BODREX EXTRA",
+    "stok_awal": 80,
+    "stok_akhir": 46,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8993365120020",
+    "nama_produk_referensi": "MADU TJ SACHET JERUK",
+    "stok_awal": 85,
+    "stok_akhir": 73,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak C1 - Vitamin & Suplemen"
+  },
+  {
+    "kode_produk": "8999908042507",
+    "nama_produk_referensi": "MY BABY PWDR ORGNL 135",
+    "stok_awal": 79,
+    "stok_akhir": 45,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "2340144",
+    "nama_produk_referensi": "SPOIT 5ML",
+    "stok_awal": 121,
+    "stok_akhir": 98,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak D1 - Alat Kesehatan"
+  },
+  {
+    "kode_produk": "8999809400031",
+    "nama_produk_referensi": "STOP COLD",
+    "stok_awal": 38,
+    "stok_akhir": 17,
+    "stok_minimum": 20,
+    "status_stok": "Stok Menipis",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8994064111487",
+    "nama_produk_referensi": "DODO NIPPLE MIX BULAT",
+    "stok_awal": 59,
+    "stok_akhir": 20,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8992858564112",
+    "nama_produk_referensi": "PROMAG SUSP 60ML",
+    "stok_awal": 95,
+    "stok_akhir": 60,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "8995102800448",
+    "nama_produk_referensi": "SAFE CARE 10ML",
+    "stok_awal": 117,
+    "stok_akhir": 92,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak E1 - Obat Luar"
+  },
+  {
+    "kode_produk": "8992112011017",
+    "nama_produk_referensi": "ENERVON-C",
+    "stok_awal": 118,
+    "stok_akhir": 96,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak C1 - Vitamin & Suplemen"
+  },
+  {
+    "kode_produk": "4897016459009",
+    "nama_produk_referensi": "MEDICATED OIL 12ML",
+    "stok_awal": 75,
+    "stok_akhir": 68,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "1220067",
+    "nama_produk_referensi": "BODREX",
+    "stok_awal": 102,
+    "stok_akhir": 76,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "8993058300500",
+    "nama_produk_referensi": "KOMIX JAHE",
+    "stok_awal": 51,
+    "stok_akhir": 21,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "1220073",
+    "nama_produk_referensi": "CTM",
+    "stok_awal": 115,
+    "stok_akhir": 72,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "1120054",
+    "nama_produk_referensi": "PIROXICAM 20MG",
+    "stok_awal": 98,
+    "stok_akhir": 69,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "1120030",
+    "nama_produk_referensi": "DEXAMETASONE 0.5MG",
+    "stok_awal": 126,
+    "stok_akhir": 86,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8992843103050",
+    "nama_produk_referensi": "BETADINE SOLUTION 5ML",
+    "stok_awal": 63,
+    "stok_akhir": 45,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak D1 - Alat Kesehatan"
+  },
+  {
+    "kode_produk": "8993176110111",
+    "nama_produk_referensi": "MINYAK GPU 30ML",
+    "stok_awal": 76,
+    "stok_akhir": 44,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak E1 - Obat Luar"
+  },
+  {
+    "kode_produk": "2340220",
+    "nama_produk_referensi": "MASKER DUCKBILL",
+    "stok_awal": 33,
+    "stok_akhir": 7,
+    "stok_minimum": 10,
+    "status_stok": "Stok Menipis",
+    "lokasi_rak": "Rak D1 - Alat Kesehatan"
+  },
+  {
+    "kode_produk": "1230218",
+    "nama_produk_referensi": "ORALIT",
+    "stok_awal": 113,
+    "stok_akhir": 87,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8997021870663",
+    "nama_produk_referensi": "HOT IN DCL 30G",
+    "stok_awal": 50,
+    "stok_akhir": 4,
+    "stok_minimum": 10,
+    "status_stok": "Stok Menipis",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "1120044",
+    "nama_produk_referensi": "MELOXICAM 7,5MG",
+    "stok_awal": 125,
+    "stok_akhir": 84,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8999777090579",
+    "nama_produk_referensi": "HANSAPLAST KOYO PANAS",
+    "stok_awal": 77,
+    "stok_akhir": 34,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak D1 - Alat Kesehatan"
+  },
+  {
+    "kode_produk": "8993176110074",
+    "nama_produk_referensi": "MKP CAPLANG 60ML",
+    "stok_awal": 115,
+    "stok_akhir": 76,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "1120038",
+    "nama_produk_referensi": "IBU PROFEN 500MG",
+    "stok_awal": 88,
+    "stok_akhir": 42,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8997025201616",
+    "nama_produk_referensi": "SUTRA LUBRICANT 30ML",
+    "stok_awal": 110,
+    "stok_akhir": 87,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak D1 - Alat Kesehatan"
+  },
+  {
+    "kode_produk": "2340145",
+    "nama_produk_referensi": "SPOIT 3ML",
+    "stok_awal": 118,
+    "stok_akhir": 91,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak D1 - Alat Kesehatan"
+  },
+  {
+    "kode_produk": "1130137",
+    "nama_produk_referensi": "SUCRALFAT",
+    "stok_awal": 30,
+    "stok_akhir": 25,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "8999908005502",
+    "nama_produk_referensi": "VIT A IPI",
+    "stok_awal": 96,
+    "stok_akhir": 67,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8993176812022",
+    "nama_produk_referensi": "BALSEM OTOT GELIGA 20G",
+    "stok_awal": 118,
+    "stok_akhir": 75,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak E1 - Obat Luar"
+  },
+  {
+    "kode_produk": "1120045",
+    "nama_produk_referensi": "MELOXICAM 15MG",
+    "stok_awal": 84,
+    "stok_akhir": 51,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "1120053",
+    "nama_produk_referensi": "PARACETAMOL 500MG",
+    "stok_awal": 81,
+    "stok_akhir": 40,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8997021873220",
+    "nama_produk_referensi": "FRESH CARE SMASH MATCHA",
+    "stok_awal": 117,
+    "stok_akhir": 83,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak E1 - Obat Luar"
+  },
+  {
+    "kode_produk": "8997007270166",
+    "nama_produk_referensi": "MAGIC POWER ICE BLAST",
+    "stok_awal": 104,
+    "stok_akhir": 88,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8852961002102",
+    "nama_produk_referensi": "SUTRA MERAH 3S",
+    "stok_awal": 98,
+    "stok_akhir": 58,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak D1 - Alat Kesehatan"
+  },
+  {
+    "kode_produk": "1220068",
+    "nama_produk_referensi": "BODREXIN",
+    "stok_awal": 51,
+    "stok_akhir": 37,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8997025200213",
+    "nama_produk_referensi": "TESTPACK ANDALAN",
+    "stok_awal": 101,
+    "stok_akhir": 66,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak D1 - Alat Kesehatan"
+  },
+  {
+    "kode_produk": "1120050",
+    "nama_produk_referensi": "METHYLPREDNISOLONE 8MG",
+    "stok_awal": 113,
+    "stok_akhir": 77,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8993176110098",
+    "nama_produk_referensi": "MKP CAPLANG 15ML",
+    "stok_awal": 53,
+    "stok_akhir": 33,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "OBT0330",
+    "nama_produk_referensi": "MUCOS AMBROXOL HCL DROPS",
+    "stok_awal": 32,
+    "stok_akhir": 4,
+    "stok_minimum": 10,
+    "status_stok": "Stok Menipis",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8996001600849",
+    "nama_produk_referensi": "NIPIS MADU",
+    "stok_awal": 104,
+    "stok_akhir": 57,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak C1 - Vitamin & Suplemen"
+  },
+  {
+    "kode_produk": "8998667100169",
+    "nama_produk_referensi": "NEO NAPACIN",
+    "stok_awal": 116,
+    "stok_akhir": 79,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8999908005205",
+    "nama_produk_referensi": "VIT C IPI 45S",
+    "stok_awal": 29,
+    "stok_akhir": 13,
+    "stok_minimum": 15,
+    "status_stok": "Stok Menipis",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "8998898810240",
+    "nama_produk_referensi": "ESEMAG",
+    "stok_awal": 42,
+    "stok_akhir": 3,
+    "stok_minimum": 10,
+    "status_stok": "Stok Menipis",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "8999908284907",
+    "nama_produk_referensi": "MY BABY M.TELON PLUS 90ML",
+    "stok_awal": 54,
+    "stok_akhir": 40,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak E1 - Obat Luar"
+  },
+  {
+    "kode_produk": "8994887007264",
+    "nama_produk_referensi": "ULTRAFIX 5X5",
+    "stok_awal": 34,
+    "stok_akhir": 26,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8994887008544",
+    "nama_produk_referensi": "KASA STERIL HEXA",
+    "stok_awal": 83,
+    "stok_akhir": 43,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak D1 - Alat Kesehatan"
+  },
+  {
+    "kode_produk": "8993176803075",
+    "nama_produk_referensi": "GREEN OIL HERBAL 5ML",
+    "stok_awal": 64,
+    "stok_akhir": 50,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak C1 - Vitamin & Suplemen"
+  },
+  {
+    "kode_produk": "8993571002196",
+    "nama_produk_referensi": "OBAT KURAP 19 10ML",
+    "stok_awal": 117,
+    "stok_akhir": 78,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8996001600269",
+    "nama_produk_referensi": "LEMINERAL BTL 600ML",
+    "stok_awal": 75,
+    "stok_akhir": 48,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Etalase Depan - Minuman"
+  },
+  {
+    "kode_produk": "8998667100732",
+    "nama_produk_referensi": "INZA",
+    "stok_awal": 48,
+    "stok_akhir": 31,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "1220080",
+    "nama_produk_referensi": "DEGIROL",
+    "stok_awal": 65,
+    "stok_akhir": 44,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8998667300545",
+    "nama_produk_referensi": "ANAKONIDIN OBH STRAW 30ML",
+    "stok_awal": 55,
+    "stok_akhir": 32,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8995232700526",
+    "nama_produk_referensi": "MEDI-KLIN 15G",
+    "stok_awal": 32,
+    "stok_akhir": 9,
+    "stok_minimum": 20,
+    "status_stok": "Stok Menipis",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "2340138",
+    "nama_produk_referensi": "VERBAN ONEMED 5CM",
+    "stok_awal": 99,
+    "stok_akhir": 76,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak D1 - Alat Kesehatan"
+  },
+  {
+    "kode_produk": "1210002",
+    "nama_produk_referensi": "GENOINT 15G",
+    "stok_awal": 127,
+    "stok_akhir": 88,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8998898101409",
+    "nama_produk_referensi": "TOLAK ANGIN + MADU",
+    "stok_awal": 109,
+    "stok_akhir": 82,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak C1 - Vitamin & Suplemen"
+  },
+  {
+    "kode_produk": "4987176600554",
+    "nama_produk_referensi": "VICKS VAPORUB 10G",
+    "stok_awal": 128,
+    "stok_akhir": 82,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "1120056",
+    "nama_produk_referensi": "RANITIDINE HCl 150MG",
+    "stok_awal": 68,
+    "stok_akhir": 29,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "8992870310117",
+    "nama_produk_referensi": "SALONPAS HOT",
+    "stok_awal": 48,
+    "stok_akhir": 32,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak E1 - Obat Luar"
+  },
+  {
+    "kode_produk": "8992870712096",
+    "nama_produk_referensi": "BYEBYE FEVER KIDS",
+    "stok_awal": 73,
+    "stok_akhir": 31,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "8993212111089",
+    "nama_produk_referensi": "COMBANTRIN 250MG",
+    "stok_awal": 74,
+    "stok_akhir": 61,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "1220172",
+    "nama_produk_referensi": "PONSTAN",
+    "stok_awal": 62,
+    "stok_akhir": 29,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8993176110135",
+    "nama_produk_referensi": "TELON LANG 30ML",
+    "stok_awal": 110,
+    "stok_akhir": 84,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak E1 - Obat Luar"
+  },
+  {
+    "kode_produk": "8992802037129",
+    "nama_produk_referensi": "NUT BENECOL LYCHEE",
+    "stok_awal": 82,
+    "stok_akhir": 74,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "1220117",
+    "nama_produk_referensi": "PROMAG",
+    "stok_awal": 55,
+    "stok_akhir": 12,
+    "stok_minimum": 20,
+    "status_stok": "Stok Menipis",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "1220062",
+    "nama_produk_referensi": "AMBEVEN",
+    "stok_awal": 65,
+    "stok_akhir": 58,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "1220200",
+    "nama_produk_referensi": "FARSIFEN PLUS",
+    "stok_awal": 96,
+    "stok_akhir": 72,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "9556564502159",
+    "nama_produk_referensi": "FIESTA ULTRA THIN 3S",
+    "stok_awal": 32,
+    "stok_akhir": 25,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak D1 - Alat Kesehatan"
+  },
+  {
+    "kode_produk": "8997009230199",
+    "nama_produk_referensi": "SALEP ICHTYOL",
+    "stok_awal": 106,
+    "stok_akhir": 77,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8992828831367",
+    "nama_produk_referensi": "VITAL EAR OIL",
+    "stok_awal": 125,
+    "stok_akhir": 77,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "3340160",
+    "nama_produk_referensi": "PASSEO POCKET",
+    "stok_awal": 101,
+    "stok_akhir": 76,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8993347003259",
+    "nama_produk_referensi": "PRORIS SUSP",
+    "stok_awal": 89,
+    "stok_akhir": 50,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "8993176110067",
+    "nama_produk_referensi": "MKP CAPLANG 120ML",
+    "stok_awal": 60,
+    "stok_akhir": 15,
+    "stok_minimum": 20,
+    "status_stok": "Stok Menipis",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "OBT02198992802037020",
+    "nama_produk_referensi": "NUT BENECOL ORANGE",
+    "stok_awal": 27,
+    "stok_akhir": 20,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "8997021870151",
+    "nama_produk_referensi": "FRESH CARE HOT STRONG",
+    "stok_awal": 42,
+    "stok_akhir": 30,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak E1 - Obat Luar"
+  },
+  {
+    "kode_produk": "8992846223229",
+    "nama_produk_referensi": "AKURAT TESPACK",
+    "stok_awal": 59,
+    "stok_akhir": 47,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8993176110104",
+    "nama_produk_referensi": "MINYAK GPU 60ML",
+    "stok_awal": 69,
+    "stok_akhir": 37,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak E1 - Obat Luar"
+  },
+  {
+    "kode_produk": "8997020781052",
+    "nama_produk_referensi": "CESSA HAPPY NOSE BABY",
+    "stok_awal": 124,
+    "stok_akhir": 93,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "1220118",
+    "nama_produk_referensi": "PRONICY",
+    "stok_awal": 81,
+    "stok_akhir": 57,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "1220106",
+    "nama_produk_referensi": "MEFINAL",
+    "stok_awal": 81,
+    "stok_akhir": 42,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "1220082",
+    "nama_produk_referensi": "DEXA-M 0,75MG",
+    "stok_awal": 117,
+    "stok_akhir": 88,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8852961002126",
+    "nama_produk_referensi": "SUTRA MERAH 12S",
+    "stok_awal": 61,
+    "stok_akhir": 24,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak D1 - Alat Kesehatan"
+  },
+  {
+    "kode_produk": "1220115",
+    "nama_produk_referensi": "PIL KITA",
+    "stok_awal": 83,
+    "stok_akhir": 68,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "1230135",
+    "nama_produk_referensi": "SANMOL SYR",
+    "stok_awal": 109,
+    "stok_akhir": 78,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8993430169633",
+    "nama_produk_referensi": "EGOJI JERUK",
+    "stok_awal": 40,
+    "stok_akhir": 1,
+    "stok_minimum": 5,
+    "status_stok": "Stok Menipis",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "8993099996472",
+    "nama_produk_referensi": "PAGODA SALEP 10G",
+    "stok_awal": 25,
+    "stok_akhir": 4,
+    "stok_minimum": 5,
+    "status_stok": "Stok Menipis",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8996200900085",
+    "nama_produk_referensi": "HEROCYN 50G",
+    "stok_awal": 54,
+    "stok_akhir": 27,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8997021870656",
+    "nama_produk_referensi": "HOTIN DCL60G",
+    "stok_awal": 56,
+    "stok_akhir": 31,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8992870712102",
+    "nama_produk_referensi": "BYEBYE FEVER BABY",
+    "stok_awal": 52,
+    "stok_akhir": 3,
+    "stok_minimum": 5,
+    "status_stok": "Stok Menipis",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8998667300552",
+    "nama_produk_referensi": "ANAKONIDIN OBH STRAW 60ML",
+    "stok_awal": 99,
+    "stok_akhir": 61,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "1220125",
+    "nama_produk_referensi": "TERA-F",
+    "stok_awal": 9,
+    "stok_akhir": 2,
+    "stok_minimum": 20,
+    "status_stok": "Stok Menipis",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "8992695110206",
+    "nama_produk_referensi": "PANADOL EXTRA",
+    "stok_awal": 121,
+    "stok_akhir": 73,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "1220110",
+    "nama_produk_referensi": "NEOZEP FORTE",
+    "stok_awal": 97,
+    "stok_akhir": 76,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "8993058300401",
+    "nama_produk_referensi": "KOMIX PEPERMINT",
+    "stok_awal": 44,
+    "stok_akhir": 38,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "8995227500827",
+    "nama_produk_referensi": "BALSEM CAP KAKI TIGA 20G",
+    "stok_awal": 126,
+    "stok_akhir": 88,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Etalase Depan - Minuman"
+  },
+  {
+    "kode_produk": "1220094",
+    "nama_produk_referensi": "FOLAVIT 400",
+    "stok_awal": 68,
+    "stok_akhir": 49,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "8999777026370",
+    "nama_produk_referensi": "HANSAPLAST KAIN ELASTIS",
+    "stok_awal": 118,
+    "stok_akhir": 76,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak D1 - Alat Kesehatan"
+  },
+  {
+    "kode_produk": "8997916248850",
+    "nama_produk_referensi": "MINYAK TAWON CC",
+    "stok_awal": 90,
+    "stok_akhir": 44,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak E1 - Obat Luar"
+  },
+  {
+    "kode_produk": "7640129894451",
+    "nama_produk_referensi": "ASEPSO SULPHUR 80G",
+    "stok_awal": 61,
+    "stok_akhir": 53,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8999999574802",
+    "nama_produk_referensi": "PEPSODENT SG 1S BRLIN",
+    "stok_awal": 70,
+    "stok_akhir": 46,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8993058300807",
+    "nama_produk_referensi": "KOMIX JERUK NIPIS",
+    "stok_awal": 102,
+    "stok_akhir": 85,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8994472000052",
+    "nama_produk_referensi": "MINYAK CAP KAPAK 28ML",
+    "stok_awal": 67,
+    "stok_akhir": 47,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak E1 - Obat Luar"
+  },
+  {
+    "kode_produk": "1120014",
+    "nama_produk_referensi": "ACETYLCYSTEINE 200MG",
+    "stok_awal": 52,
+    "stok_akhir": 40,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "1220124",
+    "nama_produk_referensi": "SANMOL",
+    "stok_awal": 84,
+    "stok_akhir": 51,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "1230133",
+    "nama_produk_referensi": "LERZIN",
+    "stok_awal": 28,
+    "stok_akhir": 3,
+    "stok_minimum": 5,
+    "status_stok": "Stok Menipis",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8992112025021",
+    "nama_produk_referensi": "DECOLGEN",
+    "stok_awal": 106,
+    "stok_akhir": 80,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "3340156",
+    "nama_produk_referensi": "ALCOHOL 70% 300ML",
+    "stok_awal": 25,
+    "stok_akhir": 9,
+    "stok_minimum": 10,
+    "status_stok": "Stok Menipis",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8999809103840",
+    "nama_produk_referensi": "IMUNPED SYRP",
+    "stok_awal": 95,
+    "stok_akhir": 64,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8993113032056",
+    "nama_produk_referensi": "OBH COMBI BATUK FLU MENTHOL 60ML",
+    "stok_awal": 109,
+    "stok_akhir": 75,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "1220123",
+    "nama_produk_referensi": "SANGOBION",
+    "stok_awal": 90,
+    "stok_akhir": 50,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8993365130029",
+    "nama_produk_referensi": "MADU TJ SACHET STRAW",
+    "stok_awal": 100,
+    "stok_akhir": 81,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak C1 - Vitamin & Suplemen"
+  },
+  {
+    "kode_produk": "8992802710039",
+    "nama_produk_referensi": "NUT BENECOL BLACKRNT",
+    "stok_awal": 68,
+    "stok_akhir": 38,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "1220063",
+    "nama_produk_referensi": "ANDALAN PIL KB",
+    "stok_awal": 63,
+    "stok_akhir": 45,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "8992870310100",
+    "nama_produk_referensi": "SALONPAS KOYO 5X2",
+    "stok_awal": 30,
+    "stok_akhir": 3,
+    "stok_minimum": 20,
+    "status_stok": "Stok Menipis",
+    "lokasi_rak": "Rak E1 - Obat Luar"
+  },
+  {
+    "kode_produk": "8998898825107",
+    "nama_produk_referensi": "KUNYIT ASAM SIRIH",
+    "stok_awal": 79,
+    "stok_akhir": 37,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "1220079",
+    "nama_produk_referensi": "DECOLSIN",
+    "stok_awal": 66,
+    "stok_akhir": 52,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "1220093",
+    "nama_produk_referensi": "FLUCADEX",
+    "stok_awal": 87,
+    "stok_akhir": 58,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "6340225",
+    "nama_produk_referensi": "STRIP URIC ACID",
+    "stok_awal": 96,
+    "stok_akhir": 82,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "6340223",
+    "nama_produk_referensi": "STRIP GLUCOSE",
+    "stok_awal": 60,
+    "stok_akhir": 48,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "1120048",
+    "nama_produk_referensi": "METFORMIN 500MG",
+    "stok_awal": 50,
+    "stok_akhir": 9,
+    "stok_minimum": 20,
+    "status_stok": "Stok Menipis",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "1120217",
+    "nama_produk_referensi": "ALLOPURINOL 300MG",
+    "stok_awal": 137,
+    "stok_akhir": 88,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8991111152059",
+    "nama_produk_referensi": "MYLANTA 50ML",
+    "stok_awal": 93,
+    "stok_akhir": 67,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "1120036",
+    "nama_produk_referensi": "GRISEOFULVIN 500MG",
+    "stok_awal": 57,
+    "stok_akhir": 23,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "4897016459016",
+    "nama_produk_referensi": "MEDICATED OIL 20ML",
+    "stok_awal": 56,
+    "stok_akhir": 43,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "8993113011051",
+    "nama_produk_referensi": "OBH COMBI MENTHOL 100ML",
+    "stok_awal": 105,
+    "stok_akhir": 64,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "2340140",
+    "nama_produk_referensi": "VERBAN ONEMED 15CM",
+    "stok_awal": 42,
+    "stok_akhir": 23,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak D1 - Alat Kesehatan"
+  },
+  {
+    "kode_produk": "1220092",
+    "nama_produk_referensi": "FAXIDEN 20MG",
+    "stok_awal": 76,
+    "stok_akhir": 70,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "8994064110398",
+    "nama_produk_referensi": "DODO COTTON BUDS BABY 132",
+    "stok_awal": 124,
+    "stok_akhir": 75,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8994472000045",
+    "nama_produk_referensi": "MINYAK CAP KAPAK 14ML",
+    "stok_awal": 110,
+    "stok_akhir": 87,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak E1 - Obat Luar"
+  },
+  {
+    "kode_produk": "8992695604767",
+    "nama_produk_referensi": "POLIDENT ADHESIVE 20G",
+    "stok_awal": 46,
+    "stok_akhir": 41,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "1220099",
+    "nama_produk_referensi": "HEMAVITON STAMINA PLUS",
+    "stok_awal": 71,
+    "stok_akhir": 56,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "1220091",
+    "nama_produk_referensi": "FATIGON",
+    "stok_awal": 69,
+    "stok_akhir": 32,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8993176120066",
+    "nama_produk_referensi": "BALSEM AKTIV 20G",
+    "stok_awal": 51,
+    "stok_akhir": 24,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak E1 - Obat Luar"
+  },
+  {
+    "kode_produk": "3340157",
+    "nama_produk_referensi": "ALCOHOL 70% 100ML",
+    "stok_awal": 76,
+    "stok_akhir": 32,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "1230129",
+    "nama_produk_referensi": "ANTASIDA SYR 60ML SAMPHARINDO",
+    "stok_awal": 59,
+    "stok_akhir": 46,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "8993005212016",
+    "nama_produk_referensi": "CALADINE BABY POW 100G",
+    "stok_awal": 93,
+    "stok_akhir": 59,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "8999777012151",
+    "nama_produk_referensi": "HANSAPLAST TRANSPARANT",
+    "stok_awal": 122,
+    "stok_akhir": 74,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak D1 - Alat Kesehatan"
+  },
+  {
+    "kode_produk": "1220108",
+    "nama_produk_referensi": "NEO RHEUMACYL",
+    "stok_awal": 23,
+    "stok_akhir": 8,
+    "stok_minimum": 10,
+    "status_stok": "Stok Menipis",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "1220077",
+    "nama_produk_referensi": "DEMACOLIN",
+    "stok_awal": 8,
+    "stok_akhir": 3,
+    "stok_minimum": 10,
+    "status_stok": "Stok Menipis",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "4987072042427",
+    "nama_produk_referensi": "KOOL FEVER DEWASA",
+    "stok_awal": 85,
+    "stok_akhir": 40,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8996200900047",
+    "nama_produk_referensi": "HEROCYN BABY 100G",
+    "stok_awal": 79,
+    "stok_akhir": 54,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8992828889887",
+    "nama_produk_referensi": "VERILE 10G",
+    "stok_awal": 48,
+    "stok_akhir": 40,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8993365170025",
+    "nama_produk_referensi": "MADU TJ SACHET ORI",
+    "stok_awal": 76,
+    "stok_akhir": 32,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak C1 - Vitamin & Suplemen"
+  },
+  {
+    "kode_produk": "8993571002172",
+    "nama_produk_referensi": "ZALF 19 7G",
+    "stok_awal": 79,
+    "stok_akhir": 43,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "8998777145067",
+    "nama_produk_referensi": "CURCUMA FORCE",
+    "stok_awal": 56,
+    "stok_akhir": 37,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak C1 - Vitamin & Suplemen"
+  },
+  {
+    "kode_produk": "8998667100084",
+    "nama_produk_referensi": "KONIDIN",
+    "stok_awal": 98,
+    "stok_akhir": 80,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "1220112",
+    "nama_produk_referensi": "NEURALGIN",
+    "stok_awal": 78,
+    "stok_akhir": 68,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8997009510055",
+    "nama_produk_referensi": "YOU C1000 ORANGE",
+    "stok_awal": 85,
+    "stok_akhir": 66,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Etalase Depan - Minuman"
+  },
+  {
+    "kode_produk": "8993430170356",
+    "nama_produk_referensi": "COOLING 5 PLUS ORANGE",
+    "stok_awal": 91,
+    "stok_akhir": 51,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8993347011018",
+    "nama_produk_referensi": "PRORIS FORTE SUSP",
+    "stok_awal": 83,
+    "stok_akhir": 46,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "5240163",
+    "nama_produk_referensi": "SALEP NOSIB 14G",
+    "stok_awal": 48,
+    "stok_akhir": 39,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "8997007270074",
+    "nama_produk_referensi": "MAGIC POWER",
+    "stok_awal": 74,
+    "stok_akhir": 57,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "8998667300248",
+    "nama_produk_referensi": "TERMOREX PCT 60ML JERUK",
+    "stok_awal": 95,
+    "stok_akhir": 76,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "1220116",
+    "nama_produk_referensi": "POLYSILANE",
+    "stok_awal": 23,
+    "stok_akhir": 15,
+    "stok_minimum": 20,
+    "status_stok": "Stok Menipis",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "OBT0342",
+    "nama_produk_referensi": "KADITIC 50",
+    "stok_awal": 43,
+    "stok_akhir": 3,
+    "stok_minimum": 10,
+    "status_stok": "Stok Menipis",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "1120020",
+    "nama_produk_referensi": "ANTASIDA DOEN 200MG",
+    "stok_awal": 59,
+    "stok_akhir": 44,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8994472000014",
+    "nama_produk_referensi": "MINYAK ANGIN KAPAK 3ML",
+    "stok_awal": 37,
+    "stok_akhir": 25,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak E1 - Obat Luar"
+  },
+  {
+    "kode_produk": "8999908059802",
+    "nama_produk_referensi": "MY BABY PWDR F/FRUIT 50",
+    "stok_awal": 117,
+    "stok_akhir": 70,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8997236681665",
+    "nama_produk_referensi": "HANDSCOON SAFEGLOVE L",
+    "stok_awal": 31,
+    "stok_akhir": 2,
+    "stok_minimum": 5,
+    "status_stok": "Stok Menipis",
+    "lokasi_rak": "Rak D1 - Alat Kesehatan"
+  },
+  {
+    "kode_produk": "8992989010564",
+    "nama_produk_referensi": "CENFRESH 0,6ML",
+    "stok_awal": 51,
+    "stok_akhir": 4,
+    "stok_minimum": 5,
+    "status_stok": "Stok Menipis",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "1110007",
+    "nama_produk_referensi": "HYDROCORTISONE ACETAT 5G",
+    "stok_awal": 42,
+    "stok_akhir": 10,
+    "stok_minimum": 20,
+    "status_stok": "Stok Menipis",
+    "lokasi_rak": "Etalase Depan - Minuman"
+  },
+  {
+    "kode_produk": "8997236681641",
+    "nama_produk_referensi": "HANDSCOON SAFEGLOVE S",
+    "stok_awal": 108,
+    "stok_akhir": 75,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak D1 - Alat Kesehatan"
+  },
+  {
+    "kode_produk": "8997021873992",
+    "nama_produk_referensi": "FRACE CARE VAPOBALM MATCHA",
+    "stok_awal": 57,
+    "stok_akhir": 30,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "1120040",
+    "nama_produk_referensi": "KETOKONZOLE 200MG",
+    "stok_awal": 82,
+    "stok_akhir": 55,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8992802710022",
+    "nama_produk_referensi": "NUT BENECOL STRAW",
+    "stok_awal": 113,
+    "stok_akhir": 69,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "2340176",
+    "nama_produk_referensi": "MASKER DEWASA",
+    "stok_awal": 80,
+    "stok_akhir": 67,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak D1 - Alat Kesehatan"
+  },
+  {
+    "kode_produk": "8994064111098",
+    "nama_produk_referensi": "DODO COTTON BUD DWI FUNGSI",
+    "stok_awal": 90,
+    "stok_akhir": 45,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "1120028",
+    "nama_produk_referensi": "CIPROFLOXACIN 500MG",
+    "stok_awal": 68,
+    "stok_akhir": 62,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "8997021870564",
+    "nama_produk_referensi": "HOT IN CREAM 120G",
+    "stok_awal": 83,
+    "stok_akhir": 36,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "8993005212023",
+    "nama_produk_referensi": "CALADINE BABY POW 55G",
+    "stok_awal": 111,
+    "stok_akhir": 83,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8997021870014",
+    "nama_produk_referensi": "FRESH CARE CITRUS",
+    "stok_awal": 33,
+    "stok_akhir": 5,
+    "stok_minimum": 15,
+    "status_stok": "Stok Menipis",
+    "lokasi_rak": "Rak E1 - Obat Luar"
+  },
+  {
+    "kode_produk": "8993430101107",
+    "nama_produk_referensi": "COOLING 5 COOLMINT",
+    "stok_awal": 124,
+    "stok_akhir": 77,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8997916248843",
+    "nama_produk_referensi": "MINYAK TAWON DD",
+    "stok_awal": 16,
+    "stok_akhir": 5,
+    "stok_minimum": 10,
+    "status_stok": "Stok Menipis",
+    "lokasi_rak": "Rak E1 - Obat Luar"
+  },
+  {
+    "kode_produk": "2340148",
+    "nama_produk_referensi": "HANDSCOON STERIL MAXTER 7",
+    "stok_awal": 87,
+    "stok_akhir": 63,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak D1 - Alat Kesehatan"
+  },
+  {
+    "kode_produk": "8995227500278",
+    "nama_produk_referensi": "LARUTAN KAKI TIGA LYCHE",
+    "stok_awal": 126,
+    "stok_akhir": 82,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Etalase Depan - Minuman"
+  },
+  {
+    "kode_produk": "9555163306045",
+    "nama_produk_referensi": "FIESTA BUBBLE GUM 3S",
+    "stok_awal": 61,
+    "stok_akhir": 27,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak D1 - Alat Kesehatan"
+  },
+  {
+    "kode_produk": "8991038110354",
+    "nama_produk_referensi": "SELECTION KAPAS 35GR",
+    "stok_awal": 103,
+    "stok_akhir": 80,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak D1 - Alat Kesehatan"
+  },
+  {
+    "kode_produk": "1110009",
+    "nama_produk_referensi": "MICONAZOLE NITRATE 10G",
+    "stok_awal": 97,
+    "stok_akhir": 48,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "1120033",
+    "nama_produk_referensi": "DOMPERIDONE 10MG",
+    "stok_awal": 60,
+    "stok_akhir": 38,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8997021873114",
+    "nama_produk_referensi": "FRESH CARE SMASH RED",
+    "stok_awal": 117,
+    "stok_akhir": 85,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak E1 - Obat Luar"
+  },
+  {
+    "kode_produk": "8885015220061",
+    "nama_produk_referensi": "INSTO REGULER",
+    "stok_awal": 60,
+    "stok_akhir": 52,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8992846223038",
+    "nama_produk_referensi": "SENSITIF STRIP",
+    "stok_awal": 68,
+    "stok_akhir": 32,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8995227500308",
+    "nama_produk_referensi": "LARUTAN KAKI TIGA JERUK",
+    "stok_awal": 90,
+    "stok_akhir": 53,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Etalase Depan - Minuman"
+  },
+  {
+    "kode_produk": "8993776878039",
+    "nama_produk_referensi": "BALSEM OTOT GELIGA 10G",
+    "stok_awal": 67,
+    "stok_akhir": 56,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak E1 - Obat Luar"
+  },
+  {
+    "kode_produk": "8997021873916",
+    "nama_produk_referensi": "FRESH CARE SMASH FRUITY",
+    "stok_awal": 78,
+    "stok_akhir": 71,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak E1 - Obat Luar"
+  },
+  {
+    "kode_produk": "8994064113863",
+    "nama_produk_referensi": "DODO FEEDING SET 002",
+    "stok_awal": 49,
+    "stok_akhir": 8,
+    "stok_minimum": 20,
+    "status_stok": "Stok Menipis",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "8998667102903",
+    "nama_produk_referensi": "XILERGY",
+    "stok_awal": 70,
+    "stok_akhir": 32,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "8992846223250",
+    "nama_produk_referensi": "SENSITIF COMPACT",
+    "stok_awal": 108,
+    "stok_akhir": 61,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8992858063011",
+    "nama_produk_referensi": "PROCOLD FLU & BATUK",
+    "stok_awal": 96,
+    "stok_akhir": 74,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "8999908356505",
+    "nama_produk_referensi": "MY BABY TELON PLUS 30ML",
+    "stok_awal": 32,
+    "stok_akhir": 7,
+    "stok_minimum": 10,
+    "status_stok": "Stok Menipis",
+    "lokasi_rak": "Rak E1 - Obat Luar"
+  },
+  {
+    "kode_produk": "8993347024742",
+    "nama_produk_referensi": "NOURISH ACNE PLAST GIRL",
+    "stok_awal": 43,
+    "stok_akhir": 3,
+    "stok_minimum": 15,
+    "status_stok": "Stok Menipis",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "1120016",
+    "nama_produk_referensi": "AMLODIPINE 10MG",
+    "stok_awal": 39,
+    "stok_akhir": 30,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "1120214",
+    "nama_produk_referensi": "ATORVASTATIN PNRML",
+    "stok_awal": 113,
+    "stok_akhir": 86,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "8994504240036",
+    "nama_produk_referensi": "HELLO PANDA CRML 42G",
+    "stok_awal": 108,
+    "stok_akhir": 66,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8997025201470",
+    "nama_produk_referensi": "FIESTA BLACK COFFE 3S",
+    "stok_awal": 97,
+    "stok_akhir": 58,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak D1 - Alat Kesehatan"
+  },
+  {
+    "kode_produk": "8992858667202",
+    "nama_produk_referensi": "PROCOLD FLU",
+    "stok_awal": 74,
+    "stok_akhir": 53,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8992727008389",
+    "nama_produk_referensi": "LAURIER DAUN SIRIH 35CM",
+    "stok_awal": 46,
+    "stok_akhir": 33,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "1120051",
+    "nama_produk_referensi": "OMEPRAZOLE 20MG",
+    "stok_awal": 83,
+    "stok_akhir": 36,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "89970252011371",
+    "nama_produk_referensi": "ANDALAN COMPACT TES PACK",
+    "stok_awal": 51,
+    "stok_akhir": 13,
+    "stok_minimum": 20,
+    "status_stok": "Stok Menipis",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "8936036029437",
+    "nama_produk_referensi": "DELFI KRICE SWEED",
+    "stok_awal": 27,
+    "stok_akhir": 2,
+    "stok_minimum": 5,
+    "status_stok": "Stok Menipis",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "4987176002679",
+    "nama_produk_referensi": "VICKS FORMULA 44 27ML",
+    "stok_awal": 84,
+    "stok_akhir": 63,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8992843121009",
+    "nama_produk_referensi": "BETADINE MOUTHWASH 100ML",
+    "stok_awal": 76,
+    "stok_akhir": 41,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak D1 - Alat Kesehatan"
+  },
+  {
+    "kode_produk": "1120042",
+    "nama_produk_referensi": "LORATADIN 10MG",
+    "stok_awal": 80,
+    "stok_akhir": 31,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8998667500020",
+    "nama_produk_referensi": "FUNGIDERM 5G",
+    "stok_awal": 26,
+    "stok_akhir": 5,
+    "stok_minimum": 5,
+    "status_stok": "Stok Menipis",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "5240165",
+    "nama_produk_referensi": "CENDO XITROL 5ML",
+    "stok_awal": 66,
+    "stok_akhir": 60,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "OBT0355",
+    "nama_produk_referensi": "PRIMOLUT N",
+    "stok_awal": 45,
+    "stok_akhir": 5,
+    "stok_minimum": 15,
+    "status_stok": "Stok Menipis",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "1220170",
+    "nama_produk_referensi": "BECOM ZET",
+    "stok_awal": 23,
+    "stok_akhir": 8,
+    "stok_minimum": 10,
+    "status_stok": "Stok Menipis",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8998898151404",
+    "nama_produk_referensi": "TOLAK ANGIN ANAK",
+    "stok_awal": 116,
+    "stok_akhir": 78,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak C1 - Vitamin & Suplemen"
+  },
+  {
+    "kode_produk": "4987072022306",
+    "nama_produk_referensi": "KOOLFEVER BABY",
+    "stok_awal": 55,
+    "stok_akhir": 46,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "1210001",
+    "nama_produk_referensi": "SCABIMIT CREAM 10G",
+    "stok_awal": 27,
+    "stok_akhir": 4,
+    "stok_minimum": 10,
+    "status_stok": "Stok Menipis",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "8994254001222",
+    "nama_produk_referensi": "HUFAGRIP BP",
+    "stok_awal": 60,
+    "stok_akhir": 13,
+    "stok_minimum": 20,
+    "status_stok": "Stok Menipis",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "1120012",
+    "nama_produk_referensi": "AMBROXOL 30MG",
+    "stok_awal": 75,
+    "stok_akhir": 54,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "1120046",
+    "nama_produk_referensi": "MECOBALAMIN 500MG",
+    "stok_awal": 85,
+    "stok_akhir": 56,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "1220087",
+    "nama_produk_referensi": "ENTROSTOP",
+    "stok_awal": 102,
+    "stok_akhir": 68,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8991977110026",
+    "nama_produk_referensi": "MBK POWDER SILVER",
+    "stok_awal": 53,
+    "stok_akhir": 5,
+    "stok_minimum": 10,
+    "status_stok": "Stok Menipis",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "8992759130041",
+    "nama_produk_referensi": "LARISST TISU TRAVEL",
+    "stok_awal": 55,
+    "stok_akhir": 41,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8998667300781",
+    "nama_produk_referensi": "SILADEX BATUK KERING MERAH",
+    "stok_awal": 56,
+    "stok_akhir": 36,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "4987072061817",
+    "nama_produk_referensi": "KOOLFEVER KIDS",
+    "stok_awal": 111,
+    "stok_akhir": 99,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8993005123022",
+    "nama_produk_referensi": "CALADINE LOTION 95ML",
+    "stok_awal": 64,
+    "stok_akhir": 34,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak E1 - Obat Luar"
+  },
+  {
+    "kode_produk": "8994064000156",
+    "nama_produk_referensi": "DODO BOTOL TIP TOP 8OZ",
+    "stok_awal": 97,
+    "stok_akhir": 61,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "1120024",
+    "nama_produk_referensi": "CEFIXIME 100MG",
+    "stok_awal": 82,
+    "stok_akhir": 52,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "1120018",
+    "nama_produk_referensi": "AMOXICILLIN TRIHIDRATE 500MG",
+    "stok_awal": 52,
+    "stok_akhir": 33,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8993113042055",
+    "nama_produk_referensi": "OBH COMBI ANAK STRAW 60ML",
+    "stok_awal": 84,
+    "stok_akhir": 72,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8996838101014",
+    "nama_produk_referensi": "NELLCO SPECIAL PE 100ML",
+    "stok_awal": 102,
+    "stok_akhir": 63,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "1220217",
+    "nama_produk_referensi": "FG TROCHES",
+    "stok_awal": 59,
+    "stok_akhir": 41,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "8992003121207",
+    "nama_produk_referensi": "PIL TUNTAS",
+    "stok_awal": 138,
+    "stok_akhir": 89,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8993113573078",
+    "nama_produk_referensi": "DESOXIMETASON COMBIPHARM",
+    "stok_awal": 94,
+    "stok_akhir": 64,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "8999908057709",
+    "nama_produk_referensi": "BODREX FLU & BATUK",
+    "stok_awal": 23,
+    "stok_akhir": 15,
+    "stok_minimum": 15,
+    "status_stok": "Stok Menipis",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8993113682053",
+    "nama_produk_referensi": "ZINCPRO",
+    "stok_awal": 72,
+    "stok_akhir": 52,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8997020781045",
+    "nama_produk_referensi": "CESSA KIDS HAPPY NOSE",
+    "stok_awal": 124,
+    "stok_akhir": 85,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8998667500969",
+    "nama_produk_referensi": "PARAMEX NYERI OTOT HOTCREAM 30G",
+    "stok_awal": 24,
+    "stok_akhir": 7,
+    "stok_minimum": 10,
+    "status_stok": "Stok Menipis",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "1110008",
+    "nama_produk_referensi": "KETOCONAZOLE 10G",
+    "stok_awal": 91,
+    "stok_akhir": 58,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8997020781083",
+    "nama_produk_referensi": "CESSA FEDROP KIDS",
+    "stok_awal": 91,
+    "stok_akhir": 71,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "8995201800974",
+    "nama_produk_referensi": "TEMPRA SYRP ANGGUR 30ML",
+    "stok_awal": 82,
+    "stok_akhir": 39,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8996838920066",
+    "nama_produk_referensi": "BEDAK SALICYL MENTHOL 60G",
+    "stok_awal": 66,
+    "stok_akhir": 17,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak E1 - Obat Luar"
+  },
+  {
+    "kode_produk": "8992858589115",
+    "nama_produk_referensi": "WOODS BERDAHAK BIRU",
+    "stok_awal": 109,
+    "stok_akhir": 87,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8997232502834",
+    "nama_produk_referensi": "MINYAK GOSOK BERUANG 30ML",
+    "stok_awal": 20,
+    "stok_akhir": 1,
+    "stok_minimum": 5,
+    "status_stok": "Stok Menipis",
+    "lokasi_rak": "Rak E1 - Obat Luar"
+  },
+  {
+    "kode_produk": "1230216",
+    "nama_produk_referensi": "VESPERUM SUSP",
+    "stok_awal": 29,
+    "stok_akhir": 1,
+    "stok_minimum": 5,
+    "status_stok": "Stok Menipis",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "8993365132535",
+    "nama_produk_referensi": "MADU TJ MURNI 250G",
+    "stok_awal": 72,
+    "stok_akhir": 62,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak C1 - Vitamin & Suplemen"
+  },
+  {
+    "kode_produk": "6340224",
+    "nama_produk_referensi": "STRIP CHOLESTEROL",
+    "stok_awal": 98,
+    "stok_akhir": 70,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "1120011",
+    "nama_produk_referensi": "ALLOPURINOL 100MG",
+    "stok_awal": 55,
+    "stok_akhir": 44,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "1120058",
+    "nama_produk_referensi": "SIMVASTATIN 10MG",
+    "stok_awal": 141,
+    "stok_akhir": 92,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8993176120059",
+    "nama_produk_referensi": "BALSEM AKTIV 40G",
+    "stok_awal": 39,
+    "stok_akhir": 9,
+    "stok_minimum": 10,
+    "status_stok": "Stok Menipis",
+    "lokasi_rak": "Rak E1 - Obat Luar"
+  },
+  {
+    "kode_produk": "8999999707859",
+    "nama_produk_referensi": "CLOSEUP 180G",
+    "stok_awal": 13,
+    "stok_akhir": 3,
+    "stok_minimum": 5,
+    "status_stok": "Stok Menipis",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8992821100026",
+    "nama_produk_referensi": "ROHTO 7ML",
+    "stok_awal": 76,
+    "stok_akhir": 63,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "4987176008718",
+    "nama_produk_referensi": "VICKS VAPORUB 25G",
+    "stok_awal": 136,
+    "stok_akhir": 90,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "8999908208200",
+    "nama_produk_referensi": "MY BABY PWDR S/FLWR 90",
+    "stok_awal": 64,
+    "stok_akhir": 36,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "8997025201463",
+    "nama_produk_referensi": "FIESTA WATERMELON 3S",
+    "stok_awal": 71,
+    "stok_akhir": 42,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak D1 - Alat Kesehatan"
+  },
+  {
+    "kode_produk": "8997007270005",
+    "nama_produk_referensi": "MAGIC POWER CRIMSON",
+    "stok_awal": 70,
+    "stok_akhir": 25,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "1220066",
+    "nama_produk_referensi": "BIOGESIC",
+    "stok_awal": 16,
+    "stok_akhir": 9,
+    "stok_minimum": 15,
+    "status_stok": "Stok Menipis",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8995201800028",
+    "nama_produk_referensi": "COUNTERPAIN 30G",
+    "stok_awal": 47,
+    "stok_akhir": 28,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak E1 - Obat Luar"
+  },
+  {
+    "kode_produk": "1110168",
+    "nama_produk_referensi": "GENTAMICIN 0,1% SALP",
+    "stok_awal": 78,
+    "stok_akhir": 40,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "1210216",
+    "nama_produk_referensi": "BETASON-N",
+    "stok_awal": 54,
+    "stok_akhir": 24,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8993478101053",
+    "nama_produk_referensi": "ACTIVED MERAH",
+    "stok_awal": 84,
+    "stok_akhir": 67,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8997028989085",
+    "nama_produk_referensi": "DERMAFIX T 10X12",
+    "stok_awal": 103,
+    "stok_akhir": 54,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8992843100301",
+    "nama_produk_referensi": "BETADINE SOLUTION 30ML",
+    "stok_awal": 125,
+    "stok_akhir": 81,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak D1 - Alat Kesehatan"
+  },
+  {
+    "kode_produk": "8997021870137",
+    "nama_produk_referensi": "FRESH CARE SPLASH FRUITY",
+    "stok_awal": 62,
+    "stok_akhir": 52,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak E1 - Obat Luar"
+  },
+  {
+    "kode_produk": "1120019",
+    "nama_produk_referensi": "ANTALGIN PIM 500MG",
+    "stok_awal": 101,
+    "stok_akhir": 69,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "1220089",
+    "nama_produk_referensi": "ESTER C",
+    "stok_awal": 82,
+    "stok_akhir": 65,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "8999809400017",
+    "nama_produk_referensi": "NATURE E SKIN START",
+    "stok_awal": 96,
+    "stok_akhir": 56,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "8992695243034",
+    "nama_produk_referensi": "SCOTTS EMLS 200",
+    "stok_awal": 40,
+    "stok_akhir": 31,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "8885015220306",
+    "nama_produk_referensi": "INSTO COOL",
+    "stok_awal": 72,
+    "stok_akhir": 45,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "1230169",
+    "nama_produk_referensi": "LERZIN DROPS",
+    "stok_awal": 106,
+    "stok_akhir": 72,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "8994064110268",
+    "nama_produk_referensi": "DODO SOOTHER SA2",
+    "stok_awal": 20,
+    "stok_akhir": 2,
+    "stok_minimum": 15,
+    "status_stok": "Stok Menipis",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "5240164",
+    "nama_produk_referensi": "GENTIAN VIOLET",
+    "stok_awal": 116,
+    "stok_akhir": 80,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8993113044059",
+    "nama_produk_referensi": "OBH COMBI ANAK JERUK 60ML",
+    "stok_awal": 80,
+    "stok_akhir": 36,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "8993338005033",
+    "nama_produk_referensi": "KOYO CABE",
+    "stok_awal": 64,
+    "stok_akhir": 54,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak E1 - Obat Luar"
+  },
+  {
+    "kode_produk": "1120226",
+    "nama_produk_referensi": "SALBUTAMOL 4MG",
+    "stok_awal": 119,
+    "stok_akhir": 87,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "8993099132658",
+    "nama_produk_referensi": "PAGODA PASTILLES APEL 20G",
+    "stok_awal": 49,
+    "stok_akhir": 41,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8993099132689",
+    "nama_produk_referensi": "PAGODA PASTILLES JERUK 20G",
+    "stok_awal": 62,
+    "stok_akhir": 46,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8993099123885",
+    "nama_produk_referensi": "PAGODA PASTILLES JERUK 10G",
+    "stok_awal": 105,
+    "stok_akhir": 79,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "5240161",
+    "nama_produk_referensi": "SALEP 2-4",
+    "stok_awal": 36,
+    "stok_akhir": 18,
+    "stok_minimum": 20,
+    "status_stok": "Stok Menipis",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "1120037",
+    "nama_produk_referensi": "GUAIFENESIN 100MG",
+    "stok_awal": 82,
+    "stok_akhir": 66,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "2340152",
+    "nama_produk_referensi": "IV CATHETHER 24G",
+    "stok_awal": 18,
+    "stok_akhir": 3,
+    "stok_minimum": 5,
+    "status_stok": "Stok Menipis",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8993176110081",
+    "nama_produk_referensi": "MKP CAPLANG 30ML",
+    "stok_awal": 108,
+    "stok_akhir": 70,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8993176110142",
+    "nama_produk_referensi": "MINYAK GANDAPURA 30ML",
+    "stok_awal": 87,
+    "stok_akhir": 42,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak E1 - Obat Luar"
+  },
+  {
+    "kode_produk": "8992821100118",
+    "nama_produk_referensi": "ROHTO COOL",
+    "stok_awal": 86,
+    "stok_akhir": 53,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "8999908053800",
+    "nama_produk_referensi": "MY BABY PWDR S/FLWR 50",
+    "stok_awal": 94,
+    "stok_akhir": 76,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8993113014052",
+    "nama_produk_referensi": "OBH COMBI JAHE 100ML",
+    "stok_awal": 112,
+    "stok_akhir": 80,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8997021870571",
+    "nama_produk_referensi": "HOT IN CREAM 60G",
+    "stok_awal": 97,
+    "stok_akhir": 73,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8996200900023",
+    "nama_produk_referensi": "HEROCYN 150G",
+    "stok_awal": 32,
+    "stok_akhir": 27,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8997050805193",
+    "nama_produk_referensi": "HUKI NIPPLE MIX",
+    "stok_awal": 102,
+    "stok_akhir": 63,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "OBT0172",
+    "nama_produk_referensi": "PLOSSA CITRUS 10ML",
+    "stok_awal": 51,
+    "stok_akhir": 32,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "8992846223793",
+    "nama_produk_referensi": "AKURAT TESPACK COMPACT",
+    "stok_awal": 50,
+    "stok_akhir": 17,
+    "stok_minimum": 20,
+    "status_stok": "Stok Menipis",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8993005782021",
+    "nama_produk_referensi": "SCABIMITE BLACKSOAP",
+    "stok_awal": 86,
+    "stok_akhir": 75,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "8994064110244",
+    "nama_produk_referensi": "DODO SOOTHER SA3",
+    "stok_awal": 33,
+    "stok_akhir": 5,
+    "stok_minimum": 5,
+    "status_stok": "Stok Menipis",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8993176803082",
+    "nama_produk_referensi": "GREEN OIL HERBAL 10ML",
+    "stok_awal": 44,
+    "stok_akhir": 15,
+    "stok_minimum": 15,
+    "status_stok": "Stok Menipis",
+    "lokasi_rak": "Rak C1 - Vitamin & Suplemen"
+  },
+  {
+    "kode_produk": "8992772613071",
+    "nama_produk_referensi": "PLOSSA EUCALYPTUS",
+    "stok_awal": 49,
+    "stok_akhir": 1,
+    "stok_minimum": 10,
+    "status_stok": "Stok Menipis",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8994887028153",
+    "nama_produk_referensi": "HANDSCOON HITAM",
+    "stok_awal": 105,
+    "stok_akhir": 79,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak D1 - Alat Kesehatan"
+  },
+  {
+    "kode_produk": "8998898335408",
+    "nama_produk_referensi": "TOLAK ANGIN LINU",
+    "stok_awal": 49,
+    "stok_akhir": 21,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak C1 - Vitamin & Suplemen"
+  },
+  {
+    "kode_produk": "8993113351058",
+    "nama_produk_referensi": "OBH COMBI BATUK FLU JAHE 60ML",
+    "stok_awal": 72,
+    "stok_akhir": 50,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8991977110019",
+    "nama_produk_referensi": "MBK POWDER PUTIH",
+    "stok_awal": 103,
+    "stok_akhir": 67,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "8999908392800",
+    "nama_produk_referensi": "MY BABY M.TELON PLUS 150ML",
+    "stok_awal": 67,
+    "stok_akhir": 55,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak E1 - Obat Luar"
+  },
+  {
+    "kode_produk": "1220098",
+    "nama_produk_referensi": "GRAFADON",
+    "stok_awal": 86,
+    "stok_akhir": 65,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8994887010042",
+    "nama_produk_referensi": "DERMAFIX T 5X7",
+    "stok_awal": 32,
+    "stok_akhir": 6,
+    "stok_minimum": 10,
+    "status_stok": "Stok Menipis",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8998667401808",
+    "nama_produk_referensi": "TALITA MINYAK TELON PLUS LAV 60ML",
+    "stok_awal": 58,
+    "stok_akhir": 21,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak E1 - Obat Luar"
+  },
+  {
+    "kode_produk": "8998667401723",
+    "nama_produk_referensi": "TALITA MINYAK TELON PLUS CITRONELLA 60ML",
+    "stok_awal": 81,
+    "stok_akhir": 44,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak E1 - Obat Luar"
+  },
+  {
+    "kode_produk": "8993058304416",
+    "nama_produk_referensi": "KOMIX HERBAL BOTOL",
+    "stok_awal": 44,
+    "stok_akhir": 2,
+    "stok_minimum": 5,
+    "status_stok": "Stok Menipis",
+    "lokasi_rak": "Rak C1 - Vitamin & Suplemen"
+  },
+  {
+    "kode_produk": "8993212111102",
+    "nama_produk_referensi": "COMBANTRIN SYR",
+    "stok_awal": 77,
+    "stok_akhir": 39,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8997025201920",
+    "nama_produk_referensi": "FIESTA INTIM GEL 2IN1 MASSANGE GEL",
+    "stok_awal": 92,
+    "stok_akhir": 85,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak D1 - Alat Kesehatan"
+  },
+  {
+    "kode_produk": "8997021870090",
+    "nama_produk_referensi": "FRESH CARE LAVENDER",
+    "stok_awal": 19,
+    "stok_akhir": 6,
+    "stok_minimum": 15,
+    "status_stok": "Stok Menipis",
+    "lokasi_rak": "Rak E1 - Obat Luar"
+  },
+  {
+    "kode_produk": "8998667300972",
+    "nama_produk_referensi": "HADA ANGIN",
+    "stok_awal": 81,
+    "stok_akhir": 65,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8994453710024",
+    "nama_produk_referensi": "ETAWAKU",
+    "stok_awal": 102,
+    "stok_akhir": 91,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak C1 - Vitamin & Suplemen"
+  },
+  {
+    "kode_produk": "1220090",
+    "nama_produk_referensi": "FARSIFEN 400MG",
+    "stok_awal": 38,
+    "stok_akhir": 28,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8994064110961",
+    "nama_produk_referensi": "DODO BOTOL PAHE 4OZ",
+    "stok_awal": 67,
+    "stok_akhir": 22,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8993176812015",
+    "nama_produk_referensi": "BALSEM OTOT GELIGA 40G",
+    "stok_awal": 22,
+    "stok_akhir": 6,
+    "stok_minimum": 10,
+    "status_stok": "Stok Menipis",
+    "lokasi_rak": "Rak E1 - Obat Luar"
+  },
+  {
+    "kode_produk": "8999809103598",
+    "nama_produk_referensi": "NATURE E ACTIVE BEAUTY",
+    "stok_awal": 98,
+    "stok_akhir": 49,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "1120052",
+    "nama_produk_referensi": "ONDANSETRON 4MG",
+    "stok_awal": 76,
+    "stok_akhir": 64,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "OBT0349",
+    "nama_produk_referensi": "MUCOS SYR 60 ML",
+    "stok_awal": 104,
+    "stok_akhir": 56,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8999908204202",
+    "nama_produk_referensi": "MY BABY M.TELON PLUS 60ML",
+    "stok_awal": 82,
+    "stok_akhir": 41,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak E1 - Obat Luar"
+  },
+  {
+    "kode_produk": "OBT0180",
+    "nama_produk_referensi": "DESOXIMETASOM OGB",
+    "stok_awal": 95,
+    "stok_akhir": 88,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8996838920165",
+    "nama_produk_referensi": "BEDAK SALICYL NON MENTHOL 60G",
+    "stok_awal": 97,
+    "stok_akhir": 78,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak E1 - Obat Luar"
+  },
+  {
+    "kode_produk": "8992918401104",
+    "nama_produk_referensi": "MADU MURNI NUSANTARA 100ML",
+    "stok_awal": 97,
+    "stok_akhir": 63,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak C1 - Vitamin & Suplemen"
+  },
+  {
+    "kode_produk": "8997014050096",
+    "nama_produk_referensi": "NEO ULTRASILINE 5G",
+    "stok_awal": 103,
+    "stok_akhir": 75,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8992858245516",
+    "nama_produk_referensi": "KALPANAX KRIM 5G",
+    "stok_awal": 77,
+    "stok_akhir": 49,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8993176720624",
+    "nama_produk_referensi": "MINYAK GPU 100ML",
+    "stok_awal": 88,
+    "stok_akhir": 50,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak E1 - Obat Luar"
+  },
+  {
+    "kode_produk": "8992858664218",
+    "nama_produk_referensi": "PROMAG FORTE",
+    "stok_awal": 103,
+    "stok_akhir": 63,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8998667100046",
+    "nama_produk_referensi": "FEMINAX",
+    "stok_awal": 98,
+    "stok_akhir": 82,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "8993079831533",
+    "nama_produk_referensi": "LASERIN 60ML",
+    "stok_awal": 54,
+    "stok_akhir": 35,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8992727002387",
+    "nama_produk_referensi": "LAURIER RN WG 8S 35",
+    "stok_awal": 114,
+    "stok_akhir": 66,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8993515361570",
+    "nama_produk_referensi": "PIM TRA KOL CHERY",
+    "stok_awal": 65,
+    "stok_akhir": 56,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8997028985452",
+    "nama_produk_referensi": "ALOKOHOL 95% 300ML",
+    "stok_awal": 92,
+    "stok_akhir": 74,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "8997028985445",
+    "nama_produk_referensi": "ALKOHOL 95% 100ML",
+    "stok_awal": 105,
+    "stok_akhir": 84,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak D1 - Alat Kesehatan"
+  },
+  {
+    "kode_produk": "8852961003246",
+    "nama_produk_referensi": "SUTRA OK 12S",
+    "stok_awal": 58,
+    "stok_akhir": 52,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak D1 - Alat Kesehatan"
+  },
+  {
+    "kode_produk": "8998667300491",
+    "nama_produk_referensi": "SILADEX BATUK BERDAHAK HIJAU",
+    "stok_awal": 133,
+    "stok_akhir": 89,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8994064110237",
+    "nama_produk_referensi": "DODO SOOTHER SA1",
+    "stok_awal": 49,
+    "stok_akhir": 35,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "1220086",
+    "nama_produk_referensi": "DULCOLAX",
+    "stok_awal": 43,
+    "stok_akhir": 10,
+    "stok_minimum": 10,
+    "status_stok": "Stok Menipis",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8997011200050",
+    "nama_produk_referensi": "DECADRYL 60ML",
+    "stok_awal": 39,
+    "stok_akhir": 30,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "8851818936805",
+    "nama_produk_referensi": "LAURIER RLX NGH 8/30",
+    "stok_awal": 117,
+    "stok_akhir": 93,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8995084901584",
+    "nama_produk_referensi": "SD COTTON BUDS",
+    "stok_awal": 109,
+    "stok_akhir": 61,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "8999999706173",
+    "nama_produk_referensi": "PEPSODENT 120G",
+    "stok_awal": 109,
+    "stok_akhir": 85,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8999908909206",
+    "nama_produk_referensi": "MY BABY M.TELON LAV 60ML",
+    "stok_awal": 29,
+    "stok_akhir": 5,
+    "stok_minimum": 10,
+    "status_stok": "Stok Menipis",
+    "lokasi_rak": "Rak E1 - Obat Luar"
+  },
+  {
+    "kode_produk": "8993008125047",
+    "nama_produk_referensi": "SANAFLU",
+    "stok_awal": 46,
+    "stok_akhir": 7,
+    "stok_minimum": 10,
+    "status_stok": "Stok Menipis",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8994887002856",
+    "nama_produk_referensi": "KAPAS PUTIH ONEMED 25G",
+    "stok_awal": 120,
+    "stok_akhir": 83,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak D1 - Alat Kesehatan"
+  },
+  {
+    "kode_produk": "8994227012026",
+    "nama_produk_referensi": "KASA STERIL ONEMED",
+    "stok_awal": 72,
+    "stok_akhir": 26,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak D1 - Alat Kesehatan"
+  },
+  {
+    "kode_produk": "8994887024605",
+    "nama_produk_referensi": "MEDIGLOVES STERIL 7",
+    "stok_awal": 110,
+    "stok_akhir": 72,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8992863125001",
+    "nama_produk_referensi": "ESTER C 30S",
+    "stok_awal": 93,
+    "stok_akhir": 58,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "1220111",
+    "nama_produk_referensi": "NEROBION FORTE",
+    "stok_awal": 110,
+    "stok_akhir": 68,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "8992843120101",
+    "nama_produk_referensi": "BETADIN SALEP 10G",
+    "stok_awal": 40,
+    "stok_akhir": 20,
+    "stok_minimum": 20,
+    "status_stok": "Stok Menipis",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "9556564802709",
+    "nama_produk_referensi": "FIESTA STRW 3S",
+    "stok_awal": 52,
+    "stok_akhir": 27,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak D1 - Alat Kesehatan"
+  },
+  {
+    "kode_produk": "1220100",
+    "nama_produk_referensi": "HISTIGO 6MG",
+    "stok_awal": 79,
+    "stok_akhir": 43,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8993430169626",
+    "nama_produk_referensi": "EGOJI GUMMY STRAW",
+    "stok_awal": 99,
+    "stok_akhir": 61,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8994064111715",
+    "nama_produk_referensi": "DODO ROTARY CLEANING BRUSH",
+    "stok_awal": 81,
+    "stok_akhir": 67,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8992843992111",
+    "nama_produk_referensi": "BETADIN CLEANSER",
+    "stok_awal": 57,
+    "stok_akhir": 45,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "8994707000888",
+    "nama_produk_referensi": "MOMETASON 0,1% NOVELL",
+    "stok_awal": 83,
+    "stok_akhir": 75,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8993347025367",
+    "nama_produk_referensi": "ALBUSMIN",
+    "stok_awal": 37,
+    "stok_akhir": 28,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8993058304201",
+    "nama_produk_referensi": "BEJO JAHE MERAH",
+    "stok_awal": 95,
+    "stok_akhir": 85,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "8993079831526",
+    "nama_produk_referensi": "LASERIN 30ML",
+    "stok_awal": 79,
+    "stok_akhir": 62,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8997916248836",
+    "nama_produk_referensi": "MINYAK TAWON EE",
+    "stok_awal": 120,
+    "stok_akhir": 82,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak E1 - Obat Luar"
+  },
+  {
+    "kode_produk": "8997916248829",
+    "nama_produk_referensi": "MINYAK TAWON FF",
+    "stok_awal": 60,
+    "stok_akhir": 18,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak E1 - Obat Luar"
+  },
+  {
+    "kode_produk": "8998898280401",
+    "nama_produk_referensi": "TOLAK ANGIN FLU",
+    "stok_awal": 82,
+    "stok_akhir": 37,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak C1 - Vitamin & Suplemen"
+  },
+  {
+    "kode_produk": "8998667103054",
+    "nama_produk_referensi": "INZA FLU DAN BATUK",
+    "stok_awal": 53,
+    "stok_akhir": 25,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "6951740517799",
+    "nama_produk_referensi": "JUMPER DIGITAL BLOOD PRESS",
+    "stok_awal": 39,
+    "stok_akhir": 34,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "4711148333535",
+    "nama_produk_referensi": "BENECHECK KIT PRIME",
+    "stok_awal": 76,
+    "stok_akhir": 43,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8994064110367",
+    "nama_produk_referensi": "DODO COTTON BUDS 50S",
+    "stok_awal": 97,
+    "stok_akhir": 49,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8994887000685",
+    "nama_produk_referensi": "ONESWABS ONEMED",
+    "stok_awal": 98,
+    "stok_akhir": 85,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak D1 - Alat Kesehatan"
+  },
+  {
+    "kode_produk": "8999777019891",
+    "nama_produk_referensi": "HANSAPLAST ROLL 1,25X1",
+    "stok_awal": 78,
+    "stok_akhir": 72,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak D1 - Alat Kesehatan"
+  },
+  {
+    "kode_produk": "2340154",
+    "nama_produk_referensi": "IV CATHETHER 20G",
+    "stok_awal": 74,
+    "stok_akhir": 45,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "4897016459023",
+    "nama_produk_referensi": "MEDICATED OIL 40ML",
+    "stok_awal": 103,
+    "stok_akhir": 63,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "8997025201227",
+    "nama_produk_referensi": "SUTRA GERIGI 12+3",
+    "stok_awal": 142,
+    "stok_akhir": 94,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak D1 - Alat Kesehatan"
+  },
+  {
+    "kode_produk": "8998667100947",
+    "nama_produk_referensi": "INZANA",
+    "stok_awal": 72,
+    "stok_akhir": 45,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "8993113035057",
+    "nama_produk_referensi": "OBH COMBI BATUK FLU MADU 60ML",
+    "stok_awal": 68,
+    "stok_akhir": 39,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak C1 - Vitamin & Suplemen"
+  },
+  {
+    "kode_produk": "8995227500124",
+    "nama_produk_referensi": "LARUTAN CAP KAKI 3 200ML",
+    "stok_awal": 52,
+    "stok_akhir": 44,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Etalase Depan - Minuman"
+  },
+  {
+    "kode_produk": "8992695465719",
+    "nama_produk_referensi": "VOLTAREN GEL 10G",
+    "stok_awal": 71,
+    "stok_akhir": 33,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8999908005106",
+    "nama_produk_referensi": "VIT B COMP IPI 45S",
+    "stok_awal": 97,
+    "stok_akhir": 66,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8999988888989",
+    "nama_produk_referensi": "LARUTAN CAP BADAK BOTOL 200ML",
+    "stok_awal": 52,
+    "stok_akhir": 32,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Etalase Depan - Minuman"
+  },
+  {
+    "kode_produk": "8993365122536",
+    "nama_produk_referensi": "MADU TJ EXTRA 250G",
+    "stok_awal": 43,
+    "stok_akhir": 37,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak C1 - Vitamin & Suplemen"
+  },
+  {
+    "kode_produk": "8993005124029",
+    "nama_produk_referensi": "CALADINE POW OR 100G",
+    "stok_awal": 56,
+    "stok_akhir": 21,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8992863662414",
+    "nama_produk_referensi": "HOLISTICARE D31000",
+    "stok_awal": 133,
+    "stok_akhir": 87,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak C1 - Vitamin & Suplemen"
+  },
+  {
+    "kode_produk": "8997025201876",
+    "nama_produk_referensi": "FIESTA ULTRA THIN 12S",
+    "stok_awal": 74,
+    "stok_akhir": 50,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak D1 - Alat Kesehatan"
+  },
+  {
+    "kode_produk": "8999999707835",
+    "nama_produk_referensi": "CLOSEUP 65G",
+    "stok_awal": 49,
+    "stok_akhir": 1,
+    "stok_minimum": 20,
+    "status_stok": "Stok Menipis",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8998667300484",
+    "nama_produk_referensi": "SILADEX HIJAU ME 30ML",
+    "stok_awal": 33,
+    "stok_akhir": 7,
+    "stok_minimum": 10,
+    "status_stok": "Stok Menipis",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8993113037051",
+    "nama_produk_referensi": "OBH COMBI ANAK MADU",
+    "stok_awal": 53,
+    "stok_akhir": 23,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak C1 - Vitamin & Suplemen"
+  },
+  {
+    "kode_produk": "OBT0351",
+    "nama_produk_referensi": "VESPERUM 60ML",
+    "stok_awal": 68,
+    "stok_akhir": 56,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8992863661394",
+    "nama_produk_referensi": "HOLISTICARE KIDS",
+    "stok_awal": 115,
+    "stok_akhir": 87,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak C1 - Vitamin & Suplemen"
+  },
+  {
+    "kode_produk": "8992863662513",
+    "nama_produk_referensi": "HOLISTICARE FIT",
+    "stok_awal": 77,
+    "stok_akhir": 63,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak C1 - Vitamin & Suplemen"
+  },
+  {
+    "kode_produk": "8994064000149",
+    "nama_produk_referensi": "DODO BOTOL TIP TOP 4OZ",
+    "stok_awal": 18,
+    "stok_akhir": 4,
+    "stok_minimum": 5,
+    "status_stok": "Stok Menipis",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8998667300255",
+    "nama_produk_referensi": "ANAKONIDIN CHERY 30ML",
+    "stok_awal": 110,
+    "stok_akhir": 71,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8992858589214",
+    "nama_produk_referensi": "WOODS TIDAK BERDAHAK MERAH",
+    "stok_awal": 77,
+    "stok_akhir": 36,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "8992695542144",
+    "nama_produk_referensi": "TRIAMINIC BATUK PILEK LEMON",
+    "stok_awal": 71,
+    "stok_akhir": 56,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8992695392145",
+    "nama_produk_referensi": "TRIAMINIC PILEK JERUK",
+    "stok_awal": 100,
+    "stok_akhir": 71,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8993008260984",
+    "nama_produk_referensi": "SANBE KIDS EMULS",
+    "stok_awal": 25,
+    "stok_akhir": 18,
+    "stok_minimum": 20,
+    "status_stok": "Stok Menipis",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "4987176018083",
+    "nama_produk_referensi": "VICKS INHALER 0,5 CHIN",
+    "stok_awal": 75,
+    "stok_akhir": 60,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "8999908972309",
+    "nama_produk_referensi": "OSKADON EXTRA",
+    "stok_awal": 27,
+    "stok_akhir": 19,
+    "stok_minimum": 20,
+    "status_stok": "Stok Menipis",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8993113270052",
+    "nama_produk_referensi": "OBH COMBI ANAK APEL",
+    "stok_awal": 107,
+    "stok_akhir": 58,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8993257653551",
+    "nama_produk_referensi": "ZINKID",
+    "stok_awal": 41,
+    "stok_akhir": 1,
+    "stok_minimum": 20,
+    "status_stok": "Stok Menipis",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "8998777144152",
+    "nama_produk_referensi": "FITCOM STRW",
+    "stok_awal": 129,
+    "stok_akhir": 84,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "4987176000552",
+    "nama_produk_referensi": "VICKS VAPORUB 50G",
+    "stok_awal": 95,
+    "stok_akhir": 89,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8995227501008",
+    "nama_produk_referensi": "LARUTAN KAKI TIGA ANAK JERUK",
+    "stok_awal": 62,
+    "stok_akhir": 50,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Etalase Depan - Minuman"
+  },
+  {
+    "kode_produk": "1220107",
+    "nama_produk_referensi": "MYLANTA",
+    "stok_awal": 134,
+    "stok_akhir": 86,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8993417001178",
+    "nama_produk_referensi": "OVALE 2IN1 YAMBEAN EXT ALV",
+    "stok_awal": 95,
+    "stok_akhir": 89,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "8993417151118",
+    "nama_produk_referensi": "OVALE 2IN1 PAPAYA EXT ALV",
+    "stok_awal": 102,
+    "stok_akhir": 64,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "8992828890241",
+    "nama_produk_referensi": "WHITE-NENG 10G",
+    "stok_awal": 89,
+    "stok_akhir": 41,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "1220084",
+    "nama_produk_referensi": "DIAPET NR",
+    "stok_awal": 80,
+    "stok_akhir": 60,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "1120027",
+    "nama_produk_referensi": "CHLORPHENAMIN 4MG",
+    "stok_awal": 94,
+    "stok_akhir": 74,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8997021871097",
+    "nama_produk_referensi": "FRESH CARE MKP",
+    "stok_awal": 52,
+    "stok_akhir": 32,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak E1 - Obat Luar"
+  },
+  {
+    "kode_produk": "8999225783107",
+    "nama_produk_referensi": "KANNA 30G",
+    "stok_awal": 48,
+    "stok_akhir": 24,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8997239810093",
+    "nama_produk_referensi": "BEEME NOURISHING BALM 5G",
+    "stok_awal": 110,
+    "stok_akhir": 84,
+    "stok_minimum": 5,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8995227500254",
+    "nama_produk_referensi": "LARUTAN KAKI TIGA STRAWBERRY",
+    "stok_awal": 82,
+    "stok_akhir": 62,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Etalase Depan - Minuman"
+  },
+  {
+    "kode_produk": "8996200900092",
+    "nama_produk_referensi": "HEROCYN 85G",
+    "stok_awal": 83,
+    "stok_akhir": 43,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8993347004904",
+    "nama_produk_referensi": "POLYSILANE SUSP 100ML",
+    "stok_awal": 135,
+    "stok_akhir": 90,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A1 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8997018510046",
+    "nama_produk_referensi": "TRANSPULMIN BABY 10G",
+    "stok_awal": 99,
+    "stok_akhir": 84,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "8999809102805",
+    "nama_produk_referensi": "NATURE E ADVANCED",
+    "stok_awal": 63,
+    "stok_akhir": 55,
+    "stok_minimum": 20,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8993347018017",
+    "nama_produk_referensi": "MEDISIO",
+    "stok_awal": 53,
+    "stok_akhir": 6,
+    "stok_minimum": 15,
+    "status_stok": "Stok Menipis",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "1220105",
+    "nama_produk_referensi": "NEUROBION",
+    "stok_awal": 77,
+    "stok_akhir": 31,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8998667101760",
+    "nama_produk_referensi": "RENOVIT GOLD",
+    "stok_awal": 77,
+    "stok_akhir": 49,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  },
+  {
+    "kode_produk": "8999777765392",
+    "nama_produk_referensi": "HANSAPLAST KOYO",
+    "stok_awal": 106,
+    "stok_akhir": 86,
+    "stok_minimum": 10,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak D1 - Alat Kesehatan"
+  },
+  {
+    "kode_produk": "1120017",
+    "nama_produk_referensi": "AMPICILIN TRYHIDRATE 500MG",
+    "stok_awal": 64,
+    "stok_akhir": 39,
+    "stok_minimum": 15,
+    "status_stok": "Aman",
+    "lokasi_rak": "Rak B1 - Obat Resep"
+  },
+  {
+    "kode_produk": "1220081",
+    "nama_produk_referensi": "DEXTAMINE 2,5MG",
+    "stok_awal": 25,
+    "stok_akhir": 3,
+    "stok_minimum": 10,
+    "status_stok": "Stok Menipis",
+    "lokasi_rak": "Rak A2 - Obat Bebas"
+  }
+]
